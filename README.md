@@ -84,6 +84,7 @@ La URL es `https://carmgc01.github.io/carlos-gutierrez/`. Si cambias de usuario 
 - CSP en el HTML, enlaces externos con `rel="noopener noreferrer"` y formularios inexistentes (no se reciben datos).
 - `prefers-reduced-motion` respetado.
 - Diseño probado de 320 px a 1920 px.
+- Botón flotante de WhatsApp en el sitio, el blog y la página 404, enlazado a `573246449204`.
 - Texto base ampliado (20 px) y tamaños mínimos más grandes para mejorar la lectura de personas con visibilidad reducida.
 - PDF generado con fondos, saltos de página y enlaces visibles en impresión.
 

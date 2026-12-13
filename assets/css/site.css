@@ -1747,6 +1747,90 @@ code {
   color: #101410;
 }
 
+/* ---------- Botón flotante de WhatsApp ---------- */
+.whatsapp-float {
+  position: fixed;
+  right: max(20px, env(safe-area-inset-right));
+  bottom: max(20px, env(safe-area-inset-bottom));
+  z-index: 95;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 20px 11px 13px;
+  border-radius: 999px;
+  background: #25d366;
+  color: #0b1410;
+  font: 600 0.9rem/1 var(--sans);
+  letter-spacing: -0.01em;
+  text-decoration: none;
+  box-shadow: 0 14px 34px rgba(11, 20, 16, 0.28),
+    0 2px 8px rgba(11, 20, 16, 0.18);
+  transition: transform 0.2s var(--ease), box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+.whatsapp-float::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.5);
+  animation: whatsapp-pulse 2.8s ease-out infinite;
+  pointer-events: none;
+}
+.whatsapp-float svg {
+  width: 27px;
+  height: 27px;
+  flex: none;
+  fill: currentColor;
+}
+.whatsapp-float:hover {
+  transform: translateY(-3px);
+  background: #2ee06f;
+  box-shadow: 0 18px 40px rgba(11, 20, 16, 0.32),
+    0 3px 10px rgba(11, 20, 16, 0.2);
+}
+.whatsapp-float:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+}
+.whatsapp-float .whatsapp-float-text {
+  white-space: nowrap;
+}
+@keyframes whatsapp-pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.45);
+  }
+  70% {
+    box-shadow: 0 0 0 16px rgba(37, 211, 102, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+  }
+}
+@media (max-width: 600px) {
+  .whatsapp-float {
+    right: max(16px, env(safe-area-inset-right));
+    bottom: max(16px, env(safe-area-inset-bottom));
+    justify-content: center;
+    width: 58px;
+    height: 58px;
+    padding: 0;
+  }
+  .whatsapp-float .whatsapp-float-text {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .whatsapp-float::before {
+    animation: none;
+  }
+}
+
 /* ---------- Footer ---------- */
 .site-footer {
   padding: 46px 0 32px;
