@@ -4,6 +4,9 @@ Sitio personal y blog de **Carlos Mario Gutiérrez Castro**, fundador de PULSE. 
 
 El sitio es estático: HTML, CSS y JavaScript sin frameworks ni dependencias. Incluye una versión PDF del blog lista para descargar y compartir.
 
+**Sitio publicado:** https://carmgc01.github.io/carlos-gutierrez/  
+**Blog en PDF:** https://carmgc01.github.io/carlos-gutierrez/blog/carlos-gutierrez-blog.pdf
+
 ## Contenido
 
 | Archivo | Qué contiene |
@@ -18,6 +21,7 @@ El sitio es estático: HTML, CSS y JavaScript sin frameworks ni dependencias. In
 | `assets/img/` | Capturas y recursos de los proyectos. |
 | `assets/fonts/` | DM Sans, Space Grotesk y DM Mono servidas localmente. |
 | `tools/build-pdf.mjs` | Regenera el PDF con Chromium y el protocolo DevTools. |
+| `sitemap.xml` | Mapa del sitio para buscadores. |
 | `.github/workflows/pages.yml` | Publicación automática en GitHub Pages. |
 
 ## Vista previa local
@@ -45,7 +49,9 @@ CHROME=/usr/bin/google-chrome node tools/build-pdf.mjs
 
 ## Publicar en GitHub Pages
 
-El repositorio incluye un flujo de trabajo que publica el sitio en cada push a `main`.
+El sitio ya está publicado en **https://carmgc01.github.io/carlos-gutierrez/** mediante el flujo `.github/workflows/pages.yml`, que se ejecuta en cada push a `main`.
+
+Si necesitas recrearlo desde cero:
 
 1. Crea el repositorio y sube el contenido:
 
@@ -54,14 +60,14 @@ git init
 git add .
 git commit -m "Sitio personal y blog de Carlos Gutiérrez"
 git branch -M main
-git remote add origin https://github.com/TU-USUARIO/TU-REPO.git
+git remote add origin https://github.com/carmgc01/carlos-gutierrez.git
 git push -u origin main
 ```
 
 2. En GitHub, entra a **Settings → Pages** y selecciona **GitHub Actions** como fuente. El flujo `pages.yml` también puede habilitarlo automáticamente.
 3. Espera la acción **Deploy to GitHub Pages**. La URL queda en la pestaña **Actions** y en **Settings → Pages**.
 
-La URL será `https://TU-USUARIO.github.io/TU-REPO/` (o `https://TU-USUARIO.github.io/` si el repositorio se llama `TU-USUARIO.github.io`). Después de publicar, actualiza las etiquetas `og:image` y los datos estructurados con la URL final si quieres compartir el enlace con vista previa.
+La URL es `https://carmgc01.github.io/carlos-gutierrez/`. Si cambias de usuario o de nombre de repositorio, actualiza `canonical`, `og:url` y `og:image` en `index.html` y `blog/index.html`, además de `sitemap.xml` y `robots.txt`.
 
 ## Personalizar
 
