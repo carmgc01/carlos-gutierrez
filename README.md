@@ -1,6 +1,6 @@
 # Carlos Gutiérrez · Tecnología aplicada
 
-Sitio personal y blog de **Carlos Mario Gutiérrez Castro**, cofundador de PULSE junto a Nicolás Quiceno. Reúne el portafolio, los servicios, la experiencia y nueve artículos técnicos sobre web, NFC, códigos QR, IA, software, mantenimiento y operaciones críticas.
+Sitio personal y blog de **Carlos Mario Gutiérrez Castro**, cofundador de PULSE junto a Nicolás Quiceno. Reúne el portafolio, los servicios, la experiencia y nueve artículos técnicos sobre web, NFC, códigos QR, IA, software, mantenimiento y operaciones críticas. Los servicios incluyen redes sociales, campañas publicitarias y políticas, asesoría tecnológica y contable, cámaras de seguridad, sistemas operativos, licencias, rendimiento, encriptación y soporte remoto.
 
 El sitio es estático: HTML, CSS y JavaScript sin frameworks ni dependencias. Incluye una versión PDF del blog lista para descargar y compartir.
 
