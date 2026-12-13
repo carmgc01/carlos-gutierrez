@@ -1,6 +1,6 @@
 # Carlos Gutiérrez · Tecnología aplicada
 
-Sitio personal y blog de **Carlos Mario Gutiérrez Castro**, fundador de PULSE. Reúne el portafolio, los servicios, la experiencia y nueve artículos técnicos sobre web, NFC, códigos QR, IA, software, mantenimiento y operaciones críticas.
+Sitio personal y blog de **Carlos Mario Gutiérrez Castro**, cofundador de PULSE junto a Nicolás Quiceno. Reúne el portafolio, los servicios, la experiencia y nueve artículos técnicos sobre web, NFC, códigos QR, IA, software, mantenimiento y operaciones críticas.
 
 El sitio es estático: HTML, CSS y JavaScript sin frameworks ni dependencias. Incluye una versión PDF del blog lista para descargar y compartir.
 
@@ -18,7 +18,7 @@ El sitio es estático: HTML, CSS y JavaScript sin frameworks ni dependencias. In
 | `assets/css/site.css` | Identidad visual, diseño responsive, animaciones y estilos de impresión. |
 | `assets/js/boot.js` | Activa las animaciones antes de pintar la página. |
 | `assets/js/site.js` | Menú móvil, aparición al scroll, progreso de lectura e índice activo. |
-| `assets/img/` | Capturas y recursos de los proyectos. |
+| `assets/img/` | Capturas de los proyectos y retratos de Carlos Gutiérrez. |
 | `assets/fonts/` | DM Sans, Space Grotesk y DM Mono servidas localmente. |
 | `tools/build-pdf.mjs` | Regenera el PDF con Chromium y el protocolo DevTools. |
 | `sitemap.xml` | Mapa del sitio para buscadores. |
@@ -71,7 +71,7 @@ La URL es `https://carmgc01.github.io/carlos-gutierrez/`. Si cambias de usuario 
 
 ## Personalizar
 
-- **Contacto:** busca `carmgc01@gmail.com` y `573246449204` en `index.html`, `blog/index.html` y el perfil del PDF.
+- **Contacto:** busca `carmgc01@gmail.com` y `573246449204` en `index.html`, `blog/index.html` y el perfil del PDF. Los datos de Nicolás Quiceno (`nqm0715@gmail.com` y `573246873387`) están en la sección de contacto y en el perfil del PDF.
 - **Proyectos:** edita las tarjetas de la sección `#proyectos` en `index.html` y las capturas en `assets/img/`.
 - **Blog:** los artículos están en `blog/index.html`, uno por `<article class="post" id="...">`. El índice del blog y el índice del PDF deben actualizarse si agregas o quitas artículos.
 - **PDF:** después de cambiar el contenido, ejecuta `node tools/build-pdf.mjs`.
@@ -84,6 +84,7 @@ La URL es `https://carmgc01.github.io/carlos-gutierrez/`. Si cambias de usuario 
 - CSP en el HTML, enlaces externos con `rel="noopener noreferrer"` y formularios inexistentes (no se reciben datos).
 - `prefers-reduced-motion` respetado.
 - Diseño probado de 320 px a 1920 px.
+- Texto base ampliado (20 px) y tamaños mínimos más grandes para mejorar la lectura de personas con visibilidad reducida.
 - PDF generado con fondos, saltos de página y enlaces visibles en impresión.
 
 ## Licencia
@@ -92,5 +93,7 @@ Código bajo licencia MIT. Los textos, artículos y capturas se publican para pr
 
 ---
 
-**Carlos Mario Gutiérrez Castro** · Fundador de PULSE · Medellín, Colombia  
+**Carlos Mario Gutiérrez Castro** · Cofundador de PULSE · Medellín, Colombia  
 [carmgc01@gmail.com](mailto:carmgc01@gmail.com) · [+57 324 644 9204](https://wa.me/573246449204) · [PULSE](https://pulse-catalogo.pages.dev/)
+
+Nicolás Quiceno · cofundador · [nqm0715@gmail.com](mailto:nqm0715@gmail.com) · [+57 324 687 3387](https://wa.me/573246873387)
