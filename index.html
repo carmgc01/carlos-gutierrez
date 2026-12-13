@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'self' mailto:; object-src 'none'; frame-src 'none'; manifest-src 'self'">
+  <title>Carlos Gutiérrez · Tecnología aplicada para negocios</title>
+  <meta name="description" content="Carlos Mario Gutiérrez Castro, fundador de PULSE. Páginas web, tarjetas NFC, códigos QR, chatbots con IA, software para negocios y soporte técnico en Medellín y toda Colombia.">
+  <meta name="author" content="Carlos Mario Gutiérrez Castro">
+  <meta name="theme-color" content="#f6f7f2">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CO">
+  <meta property="og:title" content="Carlos Gutiérrez · Tecnología aplicada para negocios">
+  <meta property="og:description" content="Páginas web, tarjetas NFC, códigos QR, chatbots con IA, software y soporte técnico. Proyectos reales, explicados sin humo.">
+  <meta property="og:image" content="assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Carlos Gutiérrez, fundador de PULSE">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Carlos Gutiérrez · Tecnología aplicada para negocios">
+  <meta name="twitter:description" content="Páginas web, tarjetas NFC, códigos QR, chatbots con IA, software y soporte técnico.">
+  <meta name="twitter:image" content="assets/og.png">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="site.webmanifest">
+  <script src="assets/js/boot.js"></script>
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-web" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.4 4 5.6 4 9s-1.5 6.6-4 9c-2.5-2.4-4-5.6-4-9s1.5-6.6 4-9Z"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z"/></symbol>
+    <symbol id="i-tap" viewBox="0 0 24 24"><rect x="2.5" y="7" width="13" height="10" rx="2"/><path d="M18.5 9.2c1.2 1.7 1.2 3.9 0 5.6M16 10.5c.7 1 .7 2 0 3"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 21l2.1-5.4A8.5 8.5 0 1 1 21 11.5Z"/><path d="M8.5 9.5c.3 2.5 2.5 4.7 5 5 .6.1 1.2-.4 1.2-1v-1l-2-.7-.8.8c-1-.5-1.8-1.3-2.3-2.3l.8-.8-.7-2h-1c-.6 0-1.1.6-1 1.2Z"/></symbol>
+    <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.1 5.1L3 18l3 3 6.6-6.6a4 4 0 0 0 5.1-5.1l-2.6 2.6-2.4-2.4 2-2.2Z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6 3h3l2 5-2 1.5a12 12 0 0 0 5.5 5.5L16 13l5 2v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4 5.2 2 2 0 0 1 6 3Z"/></symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M12.04 2A9.9 9.9 0 0 0 2.1 11.9c0 1.75.46 3.46 1.33 4.97L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01a9.9 9.9 0 0 0 9.9-9.9A9.9 9.9 0 0 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-3.11.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38 8.22 8.22 0 1 1 8.22 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.7-.8-.23-.09-.39-.13-.56.12-.16.25-.64.8-.78.97-.15.16-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.16 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28Z"/></symbol>
+  </svg>
+
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Carlos Gutiérrez, ir al inicio">
+      <span class="brand-mark" aria-hidden="true">CG</span>
+      <span>
+        <span class="brand-name">Carlos Gutiérrez<span>.</span></span>
+        <span class="brand-sub">Tecnología aplicada</span>
+      </span>
+    </a>
+
+    <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+      <a href="#perfil">Perfil</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="blog/">Blog</a>
+      <a class="nav-cta" href="#contacto">Hablemos <span aria-hidden="true">↗</span></a>
+    </nav>
+
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+      <span class="sr-only">Abrir menú</span>
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+    </button>
+  </header>
+
+  <main id="contenido">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span>Disponible para proyectos · Medellín, Colombia</p>
+          <h1>Tecnología<br>que resuelve.<br><span class="mark">De verdad.</span></h1>
+          <p class="hero-lede">Soy Carlos Gutiérrez, fundador de PULSE. Diseño páginas web, tarjetas NFC, códigos QR, chatbots con IA y software para negocios. También mantengo los equipos que hacen que todo funcione.</p>
+          <div class="actions">
+            <a class="button button-dark" href="#proyectos">Ver proyectos <span aria-hidden="true">↘</span></a>
+            <a class="button button-outline" href="blog/">Leer el blog <span aria-hidden="true">↗</span></a>
+          </div>
+          <ul class="hero-tags" aria-label="Especialidades">
+            <li>Web</li>
+            <li>NFC</li>
+            <li>QR</li>
+            <li>IA</li>
+            <li>Software</li>
+            <li>Soporte</li>
+          </ul>
+          <div class="hero-meta">
+            <span><strong>24 años</strong> · Medellín</span>
+            <span class="dot" aria-hidden="true"></span>
+            <span><strong>Fundador</strong> de PULSE</span>
+            <span class="dot" aria-hidden="true"></span>
+            <span><strong>Soporte técnico</strong> · Escrutinio presidencial 2027</span>
+          </div>
+        </div>
+
+        <div class="hero-stage" aria-hidden="true">
+          <span class="stage-grid"></span>
+          <span class="stage-ring"></span>
+
+          <div class="status-float"><span class="status-dot"></span>Disponible · 2026</div>
+
+          <div class="browser">
+            <span class="browser-bar"><i></i><i></i><i></i><em>globalautosexperience.com</em></span>
+            <img src="assets/img/global-autos.webp" alt="" width="1600" height="1100">
+          </div>
+
+          <div class="terminal">
+            <div class="terminal-head"><span>terminal · carlos</span><span class="lights"><i></i><i></i><i></i></span></div>
+            <p><span class="prompt">$</span> whoami</p>
+            <p class="dim">carlos_gutierrez</p>
+            <p><span class="prompt">$</span> stack</p>
+            <p class="dim">web · nfc · qr · ia · soporte</p>
+            <p><span class="prompt">$</span> status <span class="caret"></span></p>
+          </div>
+
+          <div class="nfc-float">
+            <div class="nfc-top"><b>PULSE.</b><span>NFC · 13.56 MHz</span></div>
+            <span class="nfc-chip"></span>
+            <span class="nfc-waves"><i></i><i></i><i></i></span>
+            <div class="nfc-bottom">
+              <span><b>TAP TO CONNECT</b>Acerca tu teléfono</span>
+              <span class="mini-qr"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONFIANZA -->
+    <div class="trust">
+      <div class="wrap trust-inner">
+        <span class="trust-label">Proyectos y experiencia</span>
+        <ul class="trust-list">
+          <li>PULSE</li>
+          <li>Global Autos</li>
+          <li>Odontics</li>
+          <li>Warriors Barber</li>
+          <li>Pulse Resto</li>
+          <li>Escrutinio 2027</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- PERFIL -->
+    <section class="section" id="perfil">
+      <div class="wrap about-grid">
+        <div class="about-aside reveal">
+          <div>
+            <p class="eyebrow">01 / Perfil</p>
+            <h2>No vendo humo. Entrego cosas que funcionan.</h2>
+          </div>
+          <p>Fundador de PULSE. 24 años. Medellín, Colombia. Trabajo con negocios que necesitan resultados, no presentaciones bonitas.</p>
+        </div>
+
+        <div class="about-body reveal">
+          <p class="about-statement">Soy Carlos Mario Gutiérrez Castro. Construyo y arreglo la tecnología que tu negocio usa todos los días.</p>
+          <p>Empecé por el lado del hardware: mantenimiento, limpieza, rendimiento, instalación de Windows y Office. Después llegaron las páginas web, las tarjetas NFC, los códigos QR, los chatbots con IA y el software para restaurantes. Hoy puedo acompañar un proyecto de principio a fin: desde el equipo que no arranca hasta la página que recibe clientes a las 2 a.m.</p>
+          <p>Fundé <a href="https://pulse-catalogo.pages.dev/" target="_blank" rel="noopener noreferrer">PULSE</a>, una empresa que reúne esas soluciones en un solo lugar. La idea es simple: que el dueño de un negocio no tenga que hablar con cinco proveedores distintos para resolver un problema de tecnología.</p>
+          <p>También hice parte del soporte técnico del escrutinio presidencial 2027 en Colombia. Esa experiencia me enseñó algo que aplico en cada proyecto: cuando la tecnología sostiene una operación importante, no se improvisa. Se prueba, se documenta y se tiene un plan B.</p>
+          <div class="about-pull">“La tecnología no debería ser un dolor de cabeza. Debería ser una ventaja.”</div>
+          <p>No trabajo con promesas vagas. Defino el alcance, muestro avances, pruebo en condiciones reales y entrego con documentación. Si algo no puedo hacer, lo digo antes de cobrar.</p>
+          <div class="about-signature">
+            <span class="signature-mark" aria-hidden="true">CG</span>
+            <span class="signature-text"><b>Carlos Mario Gutiérrez Castro</b>Fundador de PULSE · Medellín, Colombia</span>
+          </div>
+          <div class="values">
+            <div class="value"><span>01</span><b>Claridad</b><small>Alcance, precios y tiempos sin letra pequeña.</small></div>
+            <div class="value"><span>02</span><b>Rendimiento</b><small>Soluciones rápidas, livianas y probadas.</small></div>
+            <div class="value"><span>03</span><b>Seguridad</b><small>Datos, accesos y equipos cuidados.</small></div>
+            <div class="value"><span>04</span><b>Acompañamiento</b><small>No desaparezco después de publicar.</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section class="section services-section" id="servicios">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">02 / Servicios</p>
+            <h2>Lo que puedo hacer<br><span class="text-muted">por tu negocio.</span></h2>
+          </div>
+          <p>Seis frentes con la misma lógica: que la tecnología te quite trabajo, no que te lo dé. Puedes contratar una pieza o el sistema completo.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-top"><span class="service-icon"><svg><use href="#i-web"/></svg></span><span class="service-num">01</span></div>
+            <h3>Páginas web y landing pages</h3>
+            <p>Sitios corporativos, portafolios y campañas pensadas para convertir. Rápidas, responsive y con un camino claro hacia WhatsApp o el formulario.</p>
+            <div class="service-tags"><span>HTML/CSS/JS</span><span>Responsive</span><span>SEO local</span><span>WhatsApp</span></div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-top"><span class="service-icon"><svg><use href="#i-bolt"/></svg></span><span class="service-num">02</span></div>
+            <h3>Rediseño y rendimiento</h3>
+            <p>Renuevo sitios lentos, desactualizados o difíciles de administrar. Menos peso, mejor lectura, navegación clara y seguridad desde la base.</p>
+            <div class="service-tags"><span>Core Web Vitals</span><span>Accesibilidad</span><span>Seguridad</span><span>Hosting</span></div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-top"><span class="service-icon"><svg><use href="#i-tap"/></svg></span><span class="service-num">03</span></div>
+            <h3>Tarjetas NFC y códigos QR</h3>
+            <p>Un toque o un escaneo para llevar al cliente a tus reseñas, tu menú, tu WhatsApp o tu tarjeta de presentación. Diseño personalizado y enlace medible.</p>
+            <div class="service-tags"><span>Reseñas</span><span>Presentación</span><span>Fidelización</span><span>Menús</span></div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-top"><span class="service-icon"><svg><use href="#i-pin"/></svg></span><span class="service-num">04</span></div>
+            <h3>Google Maps y Google Business</h3>
+            <p>Creo y optimizo tu ficha local: categorías, horarios, fotos, servicios y respuestas. Para que te encuentren quienes ya están buscando lo que vendes.</p>
+            <div class="service-tags"><span>Ficha local</span><span>Reseñas</span><span>Fotos</span><span>Horarios</span></div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-top"><span class="service-icon"><svg><use href="#i-chat"/></svg></span><span class="service-num">05</span></div>
+            <h3>Chatbots y automatización</h3>
+            <p>Asistentes para WhatsApp y Telegram con IA, base de conocimiento aprobada y paso a un humano cuando hace falta. También automatizo tareas con n8n.</p>
+            <div class="service-tags"><span>WhatsApp</span><span>IA</span><span>n8n</span><span>Cloudflare</span></div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-top"><span class="service-icon"><svg><use href="#i-wrench"/></svg></span><span class="service-num">06</span></div>
+            <h3>Software y soporte técnico</h3>
+            <p>Pulse Resto para restaurantes, paneles a medida, instalación de Windows y Office con licencia válida, mantenimiento, limpieza y optimización de equipos.</p>
+            <div class="service-tags"><span>Pulse Resto</span><span>Windows</span><span>Office</span><span>Mantenimiento</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section class="section projects-section" id="proyectos">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">03 / Proyectos</p>
+            <h2>Trabajo real.<br><span class="text-muted">Ya está en línea.</span></h2>
+          </div>
+          <p>No todos los proyectos son iguales. Estos muestran el rango: una web premium, un chatbot, una clínica, una barbería, un software y una operación crítica.</p>
+        </div>
+
+        <article class="case-featured reveal">
+          <a class="case-featured-media" href="https://globalautosexperience.com/" target="_blank" rel="noopener noreferrer" aria-label="Ver Global Autos Experience">
+            <img src="assets/img/global-autos.webp" alt="Portada del sitio Global Autos Experience" width="1600" height="1100" loading="lazy">
+          </a>
+          <div class="case-featured-body">
+            <div class="case-kicker"><span>01 / Web corporativa</span><span class="case-badge">En línea</span></div>
+            <h3>Global Autos Experience</h3>
+            <p>Sitio para renta de autos de lujo en Medellín. Dirección de arte premium, catálogo de flota, experiencias y captación de reservas por WhatsApp. Un proyecto pensado para que el cliente sienta el servicio antes de escribir.</p>
+            <div class="case-tags"><span>Diseño web</span><span>UX/UI</span><span>Reservas</span><span>Medellín</span></div>
+            <a class="case-link" href="https://globalautosexperience.com/" target="_blank" rel="noopener noreferrer">Ver sitio <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <div class="case-grid">
+          <article class="case-card reveal">
+            <div class="case-media case-media-graphic">
+              <div class="graphic-chat" aria-hidden="true">
+                <div class="chat-bubble">Hola, busco un carro para el fin de semana.<small>Cliente · 10:42</small></div>
+                <div class="chat-bubble out">Claro. ¿Qué tipo de carro necesitas y para qué fecha?<small>Asistente IA · 10:42</small></div>
+                <div class="chat-bubble">Una camioneta, del viernes al domingo.<small>Cliente · 10:43</small></div>
+                <div class="chat-bubble out">Perfecto. Te paso con un asesor para confirmar disponibilidad.<small>Handoff humano · 10:43</small></div>
+              </div>
+            </div>
+            <div class="case-body">
+              <div class="case-kicker"><span>02 / IA + WhatsApp</span><span class="case-badge">Chatbot</span></div>
+              <h3>Global Autos · Chatbot</h3>
+              <p>Atención 24/7 para una empresa de carros: responde preguntas, califica leads, comparte información del catálogo y pasa a un asesor cuando hace falta. Base de conocimiento aprobada, handoff humano y despliegue en la nube.</p>
+              <div class="case-tags"><span>IA</span><span>WhatsApp</span><span>Cloudflare</span><span>Handoff</span></div>
+            </div>
+          </article>
+
+          <article class="case-card reveal">
+            <div class="case-media">
+              <img src="assets/img/pulse.webp" alt="Portada del sitio oficial de PULSE" width="1600" height="1100" loading="lazy">
+            </div>
+            <div class="case-body">
+              <div class="case-kicker"><span>03 / Sitio oficial</span><span class="case-badge">En línea</span></div>
+              <h3>PULSE</h3>
+              <p>El sitio de mi empresa: servicios, precios de tarjetas NFC por cantidad, cotizador que arma el mensaje de WhatsApp y cabeceras de seguridad. Sin frameworks ni dependencias.</p>
+              <div class="case-tags"><span>Web</span><span>Catálogo NFC</span><span>Cotizador</span><span>Seguridad</span></div>
+              <a class="case-link" href="https://pulse-catalogo.pages.dev/" target="_blank" rel="noopener noreferrer">Ver sitio <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="case-card reveal">
+            <div class="case-media case-media-graphic">
+              <div class="graphic-odontics" aria-hidden="true">
+                <img src="assets/img/odontics.png" alt="" width="461" height="550" loading="lazy">
+              </div>
+            </div>
+            <div class="case-body">
+              <div class="case-kicker"><span>04 / Web + automatización</span><span class="case-badge">Odontics</span></div>
+              <h3>Odontics</h3>
+              <p>Sitio web para una clínica odontológica en Sabaneta y diseño de un flujo de atención administrativa por WhatsApp con n8n: preguntas frecuentes, agenda y escalamiento humano, sin datos clínicos.</p>
+              <div class="case-tags"><span>Web</span><span>n8n</span><span>Automatización</span><span>Salud</span></div>
+            </div>
+          </article>
+
+          <article class="case-card reveal">
+            <div class="case-media">
+              <img src="assets/img/warriors.webp" alt="Portada del sitio Warriors Barber Shop" width="1600" height="1100" loading="lazy">
+            </div>
+            <div class="case-body">
+              <div class="case-kicker"><span>05 / Barbería</span><span class="case-badge">Rediseño</span></div>
+              <h3>Warriors Barber Shop</h3>
+              <p>Sitio de barbería con servicios, información y contacto. Actualmente trabajo en una mejora estructural y de experiencia para que el cliente encuentre lo que busca y reserve sin fricción.</p>
+              <div class="case-tags"><span>Web</span><span>Barbería</span><span>UX</span><span>Rediseño</span></div>
+              <a class="case-link" href="https://sites.google.com/view/warriorsbarbershop/inicio" target="_blank" rel="noopener noreferrer">Ver sitio actual <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="case-card reveal">
+            <div class="case-media case-media-graphic">
+              <div class="graphic-resto" aria-hidden="true">
+                <div class="resto-head"><span>PULSE RESTO</span><span>● EN VIVO</span></div>
+                <div class="resto-item"><span>Mesa 04 · Camioneta</span><em>↗</em></div>
+                <div class="resto-item"><span>Café de origen<small>2 unidades</small></span><em>$16.000</em></div>
+                <div class="resto-item"><span>Croissant<small>1 unidad</small></span><em>$6.500</em></div>
+                <div class="resto-item"><span>Llamar al mesero</span><em>↗</em></div>
+              </div>
+            </div>
+            <div class="case-body">
+              <div class="case-kicker"><span>06 / Producto</span><span class="case-badge">Pulse Resto</span></div>
+              <h3>Pulse Resto</h3>
+              <p>Software para restaurantes, cafeterías y bares: menú digital, pedidos desde la mesa con NFC o QR, llamado al mesero, panel de pedidos en vivo y reseñas al finalizar.</p>
+              <div class="case-tags"><span>Producto</span><span>NFC/QR</span><span>Tiempo real</span><span>Restaurantes</span></div>
+              <a class="case-link" href="https://pulse-catalogo.pages.dev/#producto" target="_blank" rel="noopener noreferrer">Ver producto <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="case-card reveal">
+            <div class="case-media case-media-graphic">
+              <div class="graphic-scrutiny" aria-hidden="true">
+                <div class="line"><span class="ok">✓</span><span class="label">Equipos verificados</span><span class="bar"><i class="bar-full"></i></span></div>
+                <div class="line"><span class="ok">✓</span><span class="label">Red y energía</span><span class="bar"><i class="bar-full"></i></span></div>
+                <div class="line"><span class="ok">✓</span><span class="label">Registro de incidentes</span><span class="bar"><i class="bar-full"></i></span></div>
+                <div class="line"><span class="pending">●</span><span class="label">Turno en curso</span><span class="bar"><i class="bar-72"></i></span></div>
+                <div class="line"><span class="ok">✓</span><span class="label">Plan de contingencia</span><span class="bar"><i class="bar-full"></i></span></div>
+              </div>
+            </div>
+            <div class="case-body">
+              <div class="case-kicker"><span>07 / Operación crítica</span><span class="case-badge">2027</span></div>
+              <h3>Escrutinio presidencial</h3>
+              <p>Soporte técnico en una operación donde no se puede fallar: preparación de equipos, continuidad, verificación y resolución de incidentes bajo presión. Tecnología que sostiene un proceso, no un experimento.</p>
+              <div class="case-tags"><span>Soporte</span><span>Continuidad</span><span>Operación</span><span>Colombia</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESO -->
+    <section class="section process-section" id="proceso">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">04 / Forma de trabajo</p>
+            <h2>Menos sorpresas.<br><span class="text-muted">Más entregas.</span></h2>
+          </div>
+          <p>Un proceso corto y visible. Tú sabes qué está pasando, qué falta y cuándo se entrega. Sin reuniones eternas ni alcances que cambian solos.</p>
+        </div>
+        <div class="process-grid">
+          <div class="process-step reveal">
+            <span class="process-num">01</span>
+            <h3>Diagnóstico</h3>
+            <p>Entiendo el negocio, el problema y lo que ya existe. No propongo nada sin saber qué duele y qué se puede aprovechar.</p>
+          </div>
+          <div class="process-step reveal">
+            <span class="process-num">02</span>
+            <h3>Diseño</h3>
+            <p>Defino alcance, flujo y prioridades. Busco la solución más simple que resuelve de verdad, no la más cara.</p>
+          </div>
+          <div class="process-step reveal">
+            <span class="process-num">03</span>
+            <h3>Construcción</h3>
+            <p>Desarrollo, integro y pruebo en móvil, escritorio y condiciones reales. Cada avance se puede ver y comentar.</p>
+          </div>
+          <div class="process-step reveal">
+            <span class="process-num">04</span>
+            <h3>Entrega y soporte</h3>
+            <p>Documento, capacito y acompaño. La tecnología no termina cuando se publica: empieza a trabajar ahí.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOG -->
+    <section class="section blog-preview" id="blog">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">05 / Blog</p>
+            <h2>Lo que sé,<br><span class="text-green">explicado para que te sirva.</span></h2>
+          </div>
+          <p>Nueve artículos sobre web, NFC, IA, software, mantenimiento y operaciones críticas. Sin tecnicismos innecesarios y con listas que puedes usar hoy.</p>
+        </div>
+
+        <div class="blog-grid">
+          <a class="post-card reveal" href="blog/#web">
+            <div class="post-card-top"><span class="post-cat">Web</span><span>6 min</span></div>
+            <h3>Una página web no es un folleto: es tu vendedor de 24 horas</h3>
+            <p>Qué debe responder tu sitio en los primeros cinco segundos y cómo evitar que el visitante se vaya sin escribir.</p>
+            <div class="post-card-bottom"><span>Leer artículo</span><span aria-hidden="true">↗</span></div>
+          </a>
+          <a class="post-card reveal" href="blog/#nfc">
+            <div class="post-card-top"><span class="post-cat">NFC + QR</span><span>5 min</span></div>
+            <h3>NFC y QR: dos formas de acercar clientes a tu negocio</h3>
+            <p>Cómo funcionan, cuándo conviene cada uno y cómo usarlos para conseguir reseñas sin perseguir a nadie.</p>
+            <div class="post-card-bottom"><span>Leer artículo</span><span aria-hidden="true">↗</span></div>
+          </a>
+          <a class="post-card reveal" href="blog/#chatbots">
+            <div class="post-card-top"><span class="post-cat">IA</span><span>7 min</span></div>
+            <h3>Chatbots de WhatsApp con IA: qué pueden hacer y qué no</h3>
+            <p>Expectativas reales, límites, handoff humano y las métricas que sí importan cuando automatizas la atención.</p>
+            <div class="post-card-bottom"><span>Leer artículo</span><span aria-hidden="true">↗</span></div>
+          </a>
+          <a class="post-card reveal" href="blog/#restaurantes">
+            <div class="post-card-top"><span class="post-cat">Software</span><span>5 min</span></div>
+            <h3>Software para restaurantes: menos fricción, más tiempo para atender</h3>
+            <p>Qué debe resolver un sistema de pedidos desde la mesa y cómo evitar que la tecnología estorbe en hora pico.</p>
+            <div class="post-card-bottom"><span>Leer artículo</span><span aria-hidden="true">↗</span></div>
+          </a>
+          <a class="post-card reveal" href="blog/#mantenimiento">
+            <div class="post-card-top"><span class="post-cat">Soporte</span><span>6 min</span></div>
+            <h3>Mantenimiento de computadores: 7 señales de que tu equipo te está frenando</h3>
+            <p>Cuándo limpiar, cuándo actualizar y cuándo reemplazar. Sin cambiar piezas al azar.</p>
+            <div class="post-card-bottom"><span>Leer artículo</span><span aria-hidden="true">↗</span></div>
+          </a>
+          <a class="post-card reveal" href="blog/#escrutinio">
+            <div class="post-card-top"><span class="post-cat">Operación</span><span>6 min</span></div>
+            <h3>Soporte técnico en un escrutinio: lo que aprendí trabajando bajo presión</h3>
+            <p>Preparación, redundancia y calma. Por qué la confiabilidad es un proceso y no una casualidad.</p>
+            <div class="post-card-bottom"><span>Leer artículo</span><span aria-hidden="true">↗</span></div>
+          </a>
+        </div>
+
+        <div class="blog-preview-cta reveal">
+          <p>El blog completo tiene nueve artículos y también está disponible en PDF para leer sin conexión o compartir.</p>
+          <div class="actions">
+            <a class="button button-green" href="blog/">Leer los 9 artículos <span aria-hidden="true">↗</span></a>
+            <a class="button button-outline-light" href="blog/carlos-gutierrez-blog.pdf" download>Descargar PDF <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="contact-section" id="contacto">
+      <div class="wrap contact-grid">
+        <div class="contact-copy reveal">
+          <p class="eyebrow"><span class="status-dot"></span>06 / Contacto</p>
+          <h2>¿Construimos algo que funcione?</h2>
+          <p>Cuéntame qué necesita tu negocio. Te respondo personalmente y te digo con claridad si puedo ayudarte, cuánto cuesta y cuánto tarda.</p>
+          <div class="contact-actions">
+            <a class="button button-dark" href="mailto:carmgc01@gmail.com?subject=Quiero%20hablar%20de%20un%20proyecto">Escribir por correo <span aria-hidden="true">↗</span></a>
+            <a class="button button-outline" href="https://wa.me/573246449204?text=Hola%20Carlos%2C%20vi%20tu%20sitio%20y%20quiero%20hablar%20de%20un%20proyecto." target="_blank" rel="noopener noreferrer">Abrir WhatsApp <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+
+        <div class="contact-list reveal">
+          <a class="contact-item" href="mailto:carmgc01@gmail.com">
+            <span>Correo</span><b>carmgc01@gmail.com</b><span class="contact-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="contact-item" href="https://wa.me/573246449204" target="_blank" rel="noopener noreferrer">
+            <span>WhatsApp</span><b>+57 324 644 9204</b><span class="contact-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="contact-item" href="https://pulse-catalogo.pages.dev/" target="_blank" rel="noopener noreferrer">
+            <span>PULSE</span><b>pulse-catalogo.pages.dev</b><span class="contact-arrow" aria-hidden="true">↗</span>
+          </a>
+          <div class="contact-item">
+            <span>Ubicación</span><b>Medellín, Colombia</b><span class="contact-arrow" aria-hidden="true">•</span>
+          </div>
+          <div class="contact-note"><span>Disponible para proyectos en Medellín y toda Colombia.</span><span>Respondo personalmente.</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Carlos Gutiérrez, ir al inicio">
+            <span class="brand-mark" aria-hidden="true">CG</span>
+            <span><span class="brand-name">Carlos Gutiérrez<span>.</span></span><span class="brand-sub">Tecnología aplicada</span></span>
+          </a>
+          <p>Páginas web, NFC, QR, IA, software y soporte técnico para negocios reales. Fundador de PULSE.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Navegación del pie">
+          <a href="#perfil">Perfil</a>
+          <a href="#servicios">Servicios</a>
+          <a href="#proyectos">Proyectos</a>
+          <a href="blog/">Blog</a>
+          <a href="blog/carlos-gutierrez-blog.pdf" download>Blog en PDF</a>
+          <a href="https://pulse-catalogo.pages.dev/" target="_blank" rel="noopener noreferrer">PULSE ↗</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Carlos Mario Gutiérrez Castro. Medellín, Colombia.</span>
+        <span>Hecho con HTML, CSS y JavaScript · Sin dependencias</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# Sitemap: se agrega cuando el sitio tenga su URL definitiva.

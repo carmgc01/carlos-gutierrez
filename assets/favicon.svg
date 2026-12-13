@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Carlos Gutiérrez">
+  <rect width="64" height="64" rx="10" fill="#141714"/>
+  <path d="M17 45V19h12.6c6.2 0 10.4 3.4 10.4 8.8 0 5.5-4.2 8.9-10.4 8.9h-5.1V45H17Zm7.5-14.4h4.4c2.6 0 4.1-1 4.1-2.8 0-1.8-1.5-2.8-4.1-2.8h-4.4v5.6Z" fill="#b6fa61"/>
+  <circle cx="45" cy="42" r="5" fill="#b6fa61"/>
+</svg>

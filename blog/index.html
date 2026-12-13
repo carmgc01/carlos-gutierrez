@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'self' mailto:; object-src 'none'; frame-src 'none'; manifest-src 'self'">
+  <title>Blog · Carlos Gutiérrez · Tecnología aplicada</title>
+  <meta name="description" content="Nueve artículos sobre páginas web, tarjetas NFC, códigos QR, chatbots con IA, software para restaurantes, mantenimiento de computadores, escrutinios y automatización.">
+  <meta name="author" content="Carlos Mario Gutiérrez Castro">
+  <meta name="theme-color" content="#f6f7f2">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="es_CO">
+  <meta property="og:title" content="Blog · Carlos Gutiérrez · Tecnología aplicada">
+  <meta property="og:description" content="Lo que sé sobre web, NFC, IA, software y soporte técnico, explicado para que te sirva.">
+  <meta property="og:image" content="../assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Blog · Carlos Gutiérrez">
+  <meta name="twitter:description" content="Web, NFC, IA, software y soporte técnico explicado para que te sirva.">
+  <meta name="twitter:image" content="../assets/og.png">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="../site.webmanifest">
+  <script src="../assets/js/boot.js"></script>
+  <link rel="stylesheet" href="../assets/css/site.css">
+  <script src="../assets/js/site.js" defer></script>
+</head>
+<body data-page="blog">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <div class="reading-progress" aria-hidden="true"></div>
+
+  <header class="site-header blog-header">
+    <a class="brand" href="../index.html" aria-label="Carlos Gutiérrez, ir al inicio">
+      <span class="brand-mark" aria-hidden="true">CG</span>
+      <span>
+        <span class="brand-name">Carlos Gutiérrez<span>.</span></span>
+        <span class="brand-sub">Tecnología aplicada</span>
+      </span>
+    </a>
+
+    <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+      <a href="../index.html">Inicio</a>
+      <a href="../index.html#perfil">Perfil</a>
+      <a href="../index.html#servicios">Servicios</a>
+      <a href="../index.html#proyectos">Proyectos</a>
+      <a href="index.html" aria-current="page">Blog</a>
+      <a class="nav-cta" href="../index.html#contacto">Hablemos <span aria-hidden="true">↗</span></a>
+    </nav>
+
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+      <span class="sr-only">Abrir menú</span>
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+    </button>
+  </header>
+
+  <main id="contenido">
+    <!-- ============================================================
+         PORTADA DEL PDF (solo impresión)
+         ============================================================ -->
+    <section class="print-only print-cover">
+      <div class="print-cover-top">
+        <span>Carlos Gutiérrez · PULSE</span>
+        <span class="print-cover-mark" aria-hidden="true">CG</span>
+      </div>
+      <div class="print-cover-main">
+        <p class="print-cover-kicker">Blog + portafolio · 2026</p>
+        <h1>Conocimiento<br>aplicado a <span>negocios reales.</span></h1>
+        <p class="print-cover-sub">Web, NFC, QR, IA, software y soporte técnico. Lo que hago, cómo lo hago y lo que he aprendido trabajando con negocios y operaciones críticas.</p>
+        <div class="print-cover-meta">
+          <span><b>9 artículos</b> técnicos</span>
+          <span><b>7 proyectos</b> y experiencias</span>
+          <span><b>Medellín</b>, Colombia</span>
+        </div>
+      </div>
+      <div class="print-cover-foot">
+        <span><strong>Carlos Mario Gutiérrez Castro</strong>Fundador de PULSE · 24 años</span>
+        <span>carmgc01@gmail.com<br>+57 324 644 9204</span>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         PERFIL DEL PDF (solo impresión)
+         ============================================================ -->
+    <section class="print-only print-profile wrap">
+      <p class="eyebrow">Perfil profesional · 2026</p>
+      <h2>Carlos Mario Gutiérrez Castro</h2>
+      <p>Tengo 24 años y vivo en Medellín, Colombia. Fundé PULSE, una empresa que ayuda a negocios a vender, atender y organizarse mejor con tecnología. Trabajo en todo el ciclo: diagnóstico, diseño, construcción, publicación y soporte.</p>
+      <p>Empecé por el hardware —mantenimiento, limpieza, rendimiento, Windows y Office— y después sumé páginas web, tarjetas NFC, códigos QR, chatbots con IA, automatización y software para restaurantes. También hice parte del soporte técnico del escrutinio presidencial 2027 en Colombia.</p>
+
+      <div class="print-profile-grid">
+        <div class="print-profile-box">
+          <b>Qué hago</b>
+          <ul>
+            <li>Páginas web, landing pages y rediseño.</li>
+            <li>Tarjetas NFC y códigos QR.</li>
+            <li>Google Maps y Google Business.</li>
+            <li>Chatbots con IA y automatización con n8n.</li>
+            <li>Pulse Resto y software para negocios.</li>
+            <li>Mantenimiento y soporte de equipos.</li>
+          </ul>
+        </div>
+        <div class="print-profile-box">
+          <b>Proyectos</b>
+          <ul>
+            <li>Global Autos Experience — web corporativa.</li>
+            <li>Global Autos — chatbot de WhatsApp con IA.</li>
+            <li>PULSE — sitio oficial y catálogo NFC.</li>
+            <li>Odontics — web y automatización administrativa.</li>
+            <li>Warriors Barber Shop — web y rediseño.</li>
+            <li>Pulse Resto — software para restaurantes.</li>
+            <li>Escrutinio presidencial 2027 — soporte técnico.</li>
+          </ul>
+        </div>
+        <div class="print-profile-box">
+          <b>Principios de trabajo</b>
+          <ul>
+            <li>Alcance claro antes de empezar.</li>
+            <li>Pruebas en móvil, escritorio y condiciones reales.</li>
+            <li>Seguridad, respaldo y documentación.</li>
+            <li>Acompañamiento después de publicar.</li>
+          </ul>
+        </div>
+        <div class="print-profile-box">
+          <b>Contacto</b>
+          <p>carmgc01@gmail.com<br>+57 324 644 9204<br>Medellín, Colombia<br>pulse-catalogo.pages.dev</p>
+        </div>
+      </div>
+
+      <h3>Contenido</h3>
+      <ol class="print-toc">
+        <li><span>01</span> Una página web no es un folleto: es tu vendedor de 24 horas</li>
+        <li><span>02</span> NFC y QR: dos formas de acercar clientes a tu negocio</li>
+        <li><span>03</span> Chatbots de WhatsApp con IA: qué pueden hacer y qué no</li>
+        <li><span>04</span> Software para restaurantes: menos fricción, más tiempo para atender</li>
+        <li><span>05</span> Mantenimiento de computadores: 7 señales de que tu equipo te está frenando</li>
+        <li><span>06</span> Soporte técnico en un escrutinio: lo que aprendí trabajando bajo presión</li>
+        <li><span>07</span> Cómo elegir un proveedor tecnológico sin arrepentirte</li>
+        <li><span>08</span> Google Maps y Google Business: el escaparate que casi nadie cuida</li>
+        <li><span>09</span> Automatización con n8n: apaga el piloto automático de las tareas repetitivas</li>
+      </ol>
+    </section>
+
+    <!-- ============================================================
+         HERO DEL BLOG (pantalla)
+         ============================================================ -->
+    <section class="blog-hero screen-only">
+      <div class="wrap blog-hero-grid">
+        <div>
+          <p class="eyebrow"><span class="status-dot"></span>Blog · Conocimiento aplicado</p>
+          <h1>Lo que sé,<br><span class="mark">explicado para que te sirva.</span></h1>
+          <p class="blog-hero-lede">Nueve artículos sobre páginas web, tarjetas NFC, códigos QR, chatbots con IA, software, mantenimiento y operaciones críticas. Sin humo: lo que uso, lo que evito y lo que he aprendido trabajando.</p>
+          <div class="blog-hero-meta">
+            <span>9 artículos</span>
+            <span>≈ 50 min de lectura</span>
+            <span>Actualizado 2026</span>
+            <span>Carlos Mario Gutiérrez Castro</span>
+          </div>
+        </div>
+        <aside class="blog-hero-side">
+          <span class="side-label">Versión PDF</span>
+          <p>Descarga el blog completo con portada, perfil, proyectos y los nueve artículos. Ideal para leer sin conexión o compartir con un cliente.</p>
+          <a class="button button-dark" href="carlos-gutierrez-blog.pdf" download>Descargar PDF <span aria-hidden="true">↓</span></a>
+        </aside>
+      </div>
+    </section>
+
+    <div class="wrap blog-layout">
+      <!-- ÍNDICE -->
+      <aside class="blog-aside screen-only" id="indice" aria-label="Índice del blog">
+        <div class="blog-aside-head"><span>Índice</span><span>09 artículos</span></div>
+        <ol class="blog-toc">
+          <li><a href="#web">Una página web no es un folleto<span class="toc-cat">Web</span></a></li>
+          <li><a href="#nfc">NFC y QR: dos formas de acercar clientes<span class="toc-cat">NFC + QR</span></a></li>
+          <li><a href="#chatbots">Chatbots de WhatsApp con IA<span class="toc-cat">IA</span></a></li>
+          <li><a href="#restaurantes">Software para restaurantes sin fricción<span class="toc-cat">Software</span></a></li>
+          <li><a href="#mantenimiento">Mantenimiento de computadores<span class="toc-cat">Soporte</span></a></li>
+          <li><a href="#escrutinio">Soporte técnico bajo presión<span class="toc-cat">Operación</span></a></li>
+          <li><a href="#proveedor">Cómo elegir un proveedor tecnológico<span class="toc-cat">Negocios</span></a></li>
+          <li><a href="#google">Google Maps y Google Business<span class="toc-cat">Presencia local</span></a></li>
+          <li><a href="#automatizacion">Automatización con n8n<span class="toc-cat">Automatización</span></a></li>
+        </ol>
+        <div class="blog-aside-note">
+          <b>¿Necesitas ayuda con algo de esto?</b>
+          Escríbeme a <a href="mailto:carmgc01@gmail.com">carmgc01@gmail.com</a> o por WhatsApp al <a href="https://wa.me/573246449204" target="_blank" rel="noopener noreferrer">+57 324 644 9204</a>.
+        </div>
+      </aside>
+
+      <div class="blog-main">
+        <div class="blog-intro screen-only">
+          <p class="lead">Este blog no es un curso. Es lo que uso cuando un negocio me pide ayuda.</p>
+          <p>Cada artículo responde una pregunta concreta: qué debe tener una página web, cómo funcionan las tarjetas NFC, qué puede y qué no puede hacer un chatbot, cómo mantener un computador, cómo se trabaja en una operación crítica o cómo elegir a alguien que te ayude sin complicarte la vida. Si algo no aplica a tu caso, igual te sirve para hacer mejores preguntas.</p>
+        </div>
+
+        <!-- ============================================================
+             01 / WEB
+             ============================================================ -->
+        <article class="post" id="web">
+          <div class="post-head"><span class="post-num">01</span><span class="post-cat">Web</span><span>6 min de lectura</span></div>
+          <h2>Una página web no es un folleto: es tu vendedor de 24 horas</h2>
+          <p class="post-lede">Tu página puede ser la primera persona de tu negocio que un cliente conoce. Si no responde rápido, no es clara o no da confianza, ese cliente se va. Y no vuelve.</p>
+          <div class="post-body">
+            <p>Una página web no es un adorno para poner en la tarjeta de presentación. Es el lugar donde alguien decide si te escribe, si te llama o si busca a otro. Y esa decisión ocurre en segundos, muchas veces desde un celular y con mala señal.</p>
+
+            <h3>Los primeros cinco segundos</h3>
+            <p>Cuando alguien entra a tu sitio, debería entender cinco cosas sin hacer scroll:</p>
+            <ul>
+              <li><strong>Qué haces</strong> y para quién.</li>
+              <li><strong>Dónde estás</strong> o si atiendes a todo el país.</li>
+              <li><strong>Qué te hace distinto</strong>, sin frases vacías.</li>
+              <li><strong>Una prueba</strong>: fotos reales, proyectos, reseñas o experiencia.</li>
+              <li><strong>El siguiente paso</strong>: escribir, llamar, reservar o comprar.</li>
+            </ul>
+            <p>Si el visitante tiene que adivinar, ya perdiste. La claridad vende más que el diseño bonito. Lo ideal es que ambas cosas vayan juntas.</p>
+
+            <h3>Velocidad: el impuesto invisible</h3>
+            <p>Una página lenta se siente como una fila larga. La gente se va antes de llegar a la caja. Los principales culpables suelen ser imágenes gigantes, varios scripts que nadie usa, un hosting barato o un tema con demasiadas funciones.</p>
+            <p>No necesitas un servidor enorme. Necesitas decisiones simples:</p>
+            <ul>
+              <li>Comprimir imágenes y servirlas en el tamaño correcto.</li>
+              <li>Usar un hosting confiable y caché cuando tenga sentido.</li>
+              <li>Quitar lo que no aporta: sliders, animaciones eternas, plugins duplicados.</li>
+              <li>Medir con datos reales, no con la sensación de “a mí me carga rápido”.</li>
+            </ul>
+            <blockquote>Una web rápida no es un lujo técnico. Es parte de la experiencia del cliente.</blockquote>
+
+            <h3>El celular no es una versión secundaria</h3>
+            <p>La mayoría de las visitas de un negocio local llegan desde el celular. Eso cambia las reglas: botones grandes, texto legible, menú que se entiende, WhatsApp a un toque y formularios cortos. Si tu sitio obliga a hacer zoom o a buscar el teléfono en una esquina, estás perdiendo clientes.</p>
+            <p>También piensa en la persona que llega desde Google Maps, desde Instagram o desde un QR en la calle. No siempre tiene paciencia ni buena conexión. La página tiene que funcionar incluso cuando el contexto no es ideal.</p>
+
+            <h3>Una acción por pantalla</h3>
+            <p>Si todo es importante, nada lo es. Cada sección debería tener una intención clara: conocer el servicio, ver precios, resolver una duda o escribir. Los botones que compiten entre sí distraen. Los mensajes que explican demasiado cansan.</p>
+            <p>En un negocio local, el botón de WhatsApp suele ser el más valioso. Pero no basta con ponerlo: hay que decir qué pasa cuando la persona escribe, en cuánto tiempo respondes y qué información conviene enviar. Un buen botón sin respuesta rápida es una promesa incumplida.</p>
+
+            <h3>La confianza también se diseña</h3>
+            <p>La gente compra cuando siente que hay alguien real detrás. Eso significa fotos propias, nombres, ubicación, horarios, formas de contacto y políticas claras. También significa HTTPS, un sitio sin errores y un correo que sí se revise.</p>
+            <p>No inventes reseñas ni casos de éxito. Es mejor mostrar tres proyectos reales que veinte logos que no significan nada. La honestidad se nota y se agradece.</p>
+
+            <h3>Lo que no puede faltar</h3>
+            <ul class="checklist">
+              <li>Una frase inicial que explique qué haces y para quién.</li>
+              <li>Un botón de contacto visible en todo momento.</li>
+              <li>Fotos reales de tu negocio, equipo o producto.</li>
+              <li>Ubicación, horarios y teléfono actualizados.</li>
+              <li>Páginas de servicios con información concreta.</li>
+              <li>Velocidad aceptable en celular.</li>
+              <li>HTTPS y copias de seguridad.</li>
+              <li>Una forma de medir visitas, clics y mensajes.</li>
+            </ul>
+
+            <div class="callout callout-green">
+              <b>En la práctica</b>
+              <p>El sitio de PULSE está construido como una página estática, sin frameworks ni dependencias, con cabeceras de seguridad, cotizador que prepara el mensaje de WhatsApp y contenido que funciona incluso sin JavaScript. No es la única forma de hacerlo, pero sí una forma de mantenerlo rápido, económico y fácil de revisar.</p>
+            </div>
+
+            <p>Una buena página no hace magia. Hace su trabajo: explicar, generar confianza y facilitar el siguiente paso. Si tu sitio actual no está haciendo eso, el problema no es la cantidad de secciones. Es la claridad con la que guía a la persona.</p>
+          </div>
+          <div class="post-end"><span>Carlos Gutiérrez · PULSE</span><a href="#indice">Volver al índice ↑</a></div>
+        </article>
+
+        <!-- ============================================================
+             02 / NFC + QR
+             ============================================================ -->
+        <article class="post" id="nfc">
+          <div class="post-head"><span class="post-num">02</span><span class="post-cat">NFC + QR</span><span>5 min de lectura</span></div>
+          <h2>NFC y QR: dos formas de acercar clientes a tu negocio</h2>
+          <p class="post-lede">Un toque o un escaneo pueden llevar a un cliente directo a tus reseñas, tu menú o tu WhatsApp. La tecnología es simple; el diseño de la experiencia es lo que marca la diferencia.</p>
+          <div class="post-body">
+            <p>NFC y QR resuelven el mismo problema: conectar el mundo físico con una acción digital. La diferencia está en cómo se usan y en qué contexto. Elegir bien evita fricción y mejora la experiencia.</p>
+
+            <h3>Qué es cada uno</h3>
+            <table>
+              <thead>
+                <tr><th></th><th>NFC</th><th>QR</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Cómo se usa</td><td>Acercas el celular a la tarjeta o sticker.</td><td>Abres la cámara y escaneas el código.</td></tr>
+                <tr><td>Compatibilidad</td><td>Buena en celulares modernos; puede variar según el modelo.</td><td>Muy amplia; casi cualquier celular con cámara.</td></tr>
+                <tr><td>Experiencia</td><td>Más rápida y “mágica” cuando funciona.</td><td>Más universal y fácil de imprimir en cualquier superficie.</td></tr>
+                <tr><td>Costo</td><td>Tarjeta o sticker con chip NFC.</td><td>Impresión del código; puede ir en vitrinas, mesas o facturas.</td></tr>
+                <tr><td>Mejor uso</td><td>Mostrador, mesa, tarjeta de presentación.</td><td>Material impreso, gran formato, empaques, recibos.</td></tr>
+              </tbody>
+            </table>
+
+            <h3>Dónde funcionan mejor</h3>
+            <ul>
+              <li><strong>Reseñas en Google:</strong> un toque en el mostrador o al entregar la cuenta.</li>
+              <li><strong>Tarjetas de presentación:</strong> tu contacto, portafolio o WhatsApp sin dictar números.</li>
+              <li><strong>Menús:</strong> carta digital siempre actualizada, sin reimprimir.</li>
+              <li><strong>Fidelización:</strong> sellos, beneficios o registro a un programa.</li>
+              <li><strong>Pagos y enlaces:</strong> un QR fijo para una cuenta o un formulario.</li>
+            </ul>
+            <p>La regla es simple: la acción debe ser obvia. Si la persona tiene que pensar qué hacer después de acercar el teléfono, la tecnología ya falló.</p>
+
+            <h3>Cómo conseguir más reseñas sin perseguir a nadie</h3>
+            <p>El mejor momento para pedir una reseña es cuando el cliente acaba de vivir una buena experiencia: al pagar, al recoger el pedido, al terminar el servicio. En ese momento, un “si te gustó, nos ayudas con una reseña” funciona mejor que un correo tres días después.</p>
+            <ul>
+              <li>Pon la tarjeta o el QR donde ocurre la acción, no en un rincón.</li>
+              <li>Usa una frase corta y humana: “¿Nos regalas una reseña?”.</li>
+              <li>Lleva directo al formulario de Google, sin pasos intermedios.</li>
+              <li>Capacita al equipo para señalarlo sin presionar.</li>
+              <li>Responde las reseñas, buenas y malas. Eso también se lee.</li>
+            </ul>
+
+            <h3>Errores comunes</h3>
+            <ul>
+              <li>Usar un enlace genérico que no lleva a la ficha correcta.</li>
+              <li>Poner demasiadas opciones: reseña, Instagram, menú y pago en el mismo código.</li>
+              <li>No probar la tarjeta en Android e iPhone antes de entregarla.</li>
+              <li>Imprimir un QR pequeño o con poco contraste.</li>
+              <li>No medir si alguien lo usa. Sin datos, no sabes si funciona.</li>
+            </ul>
+
+            <h3>Cómo medir</h3>
+            <p>Si puedes, usa enlaces distintos para cada punto de contacto: mostrador, mesa, factura, tarjeta de presentación. Así sabes cuál funciona. También revisa el número de reseñas nuevas, las visitas a tu perfil y los mensajes que llegan por WhatsApp. No se trata de acumular códigos, sino de entender qué acción genera valor.</p>
+
+            <div class="callout">
+              <b>Una decisión de diseño, no de tecnología</b>
+              <p>NFC y QR son medios. Lo importante es que el cliente llegue a una página que cargue rápido, que el destino sea el correcto y que la acción tenga sentido en ese momento. Si el enlace abre una página lenta o confusa, el toque mágico se convierte en frustración.</p>
+            </div>
+          </div>
+          <div class="post-end"><span>Carlos Gutiérrez · PULSE</span><a href="#indice">Volver al índice ↑</a></div>
+        </article>
+
+        <!-- ============================================================
+             03 / CHATBOTS
+             ============================================================ -->
+        <article class="post" id="chatbots">
+          <div class="post-head"><span class="post-num">03</span><span class="post-cat">IA</span><span>7 min de lectura</span></div>
+          <h2>Chatbots de WhatsApp con IA: qué pueden hacer y qué no</h2>
+          <p class="post-lede">Un chatbot útil no es el que responde todo. Es el que responde bien lo que sabe, pide ayuda cuando no sabe y no inventa lo que no puede prometer.</p>
+          <div class="post-body">
+            <p>La IA generativa hizo que los chatbots sonaran humanos. Eso es una ventaja y un riesgo. La ventaja es que la conversación fluye; el riesgo es que un modelo sin límites invente precios, horarios o disponibilidad. En un negocio, eso cuesta dinero y confianza.</p>
+
+            <h3>Lo que un chatbot sí puede hacer</h3>
+            <ul>
+              <li>Responder preguntas frecuentes con información aprobada.</li>
+              <li>Calificar leads: qué necesita la persona, para cuándo y en qué ciudad.</li>
+              <li>Compartir catálogos, ubicaciones, horarios y enlaces.</li>
+              <li>Agendar, reprogramar o cancelar citas si está conectado a un calendario real.</li>
+              <li>Recordar seguimientos y pedir reseñas después del servicio.</li>
+              <li>Pasar a una persona cuando la conversación lo requiere.</li>
+              <li>Atender fuera del horario con expectativas claras.</li>
+            </ul>
+
+            <h3>Lo que no debería hacer</h3>
+            <ul>
+              <li>Inventar precios, disponibilidad o condiciones.</li>
+              <li>Prometer resultados clínicos, legales o financieros.</li>
+              <li>Confirmar una cita sin una reserva válida en el calendario.</li>
+              <li>Confirmar un pago sin verificación del proveedor.</li>
+              <li>Pedir datos sensibles que no necesita.</li>
+              <li>Fingir ser humano cuando el cliente pregunta si es un bot.</li>
+            </ul>
+            <blockquote>Un bot honesto dice “no lo sé” y llama a una persona. Un bot peligroso inventa una respuesta para parecer inteligente.</blockquote>
+
+            <h3>La base de conocimiento es el producto</h3>
+            <p>El modelo no es el corazón del chatbot. La información aprobada sí. Si tu base de conocimiento está desactualizada, el bot va a responder mal, aunque uses el mejor modelo del mercado.</p>
+            <ul>
+              <li>Define quién es el dueño de cada respuesta.</li>
+              <li>Registra la fecha de vigencia de precios y promociones.</li>
+              <li>Separa lo informativo de lo transaccional.</li>
+              <li>Versiona los cambios y prueba antes de publicar.</li>
+              <li>Incluye preguntas difíciles: quejas, excepciones, urgencias.</li>
+            </ul>
+
+            <h3>Handoff: el bot no tiene que ganar siempre</h3>
+            <p>El mejor chatbot sabe cuándo detenerse. Una queja, una duda compleja, una solicitud de excepción o una conversación que se frustra debería pasar a una persona. El handoff no es un fracaso: es parte del diseño.</p>
+            <p>Define reglas claras: qué palabras o situaciones activan el paso a humano, a qué canal llega, en cuánto tiempo se responde y qué ve la persona mientras espera. Si el bot dice “te paso con un asesor” y nadie responde, la experiencia es peor que si nunca hubiera existido.</p>
+
+            <h3>Cómo se ve una arquitectura sana</h3>
+            <ol>
+              <li><strong>Canal:</strong> WhatsApp, Telegram o web.</li>
+              <li><strong>Recepción:</strong> normaliza el mensaje, identifica al cliente y el contexto.</li>
+              <li><strong>Intención:</strong> clasifica qué quiere la persona.</li>
+              <li><strong>Conocimiento:</strong> busca en la base aprobada antes de responder.</li>
+              <li><strong>Acción:</strong> consulta calendario, catálogo o pago con herramientas deterministas.</li>
+              <li><strong>Handoff:</strong> deriva a una persona cuando hace falta.</li>
+              <li><strong>Registro:</strong> guarda lo mínimo necesario para mejorar y auditar.</li>
+            </ol>
+
+            <h3>Métricas que importan</h3>
+            <table>
+              <thead>
+                <tr><th>Métrica</th><th>Qué te dice</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Tiempo de primera respuesta</td><td>Qué tan rápido se siente la atención.</td></tr>
+                <tr><td>Resolución sin humano</td><td>Cuánto trabajo repetitivo se quitó al equipo.</td></tr>
+                <tr><td>Tasa de handoff</td><td>Si el bot está reconociendo sus límites.</td></tr>
+                <tr><td>Leads calificados</td><td>Si la conversación genera oportunidades reales.</td></tr>
+                <tr><td>Errores o quejas</td><td>Qué información o flujo hay que corregir.</td></tr>
+                <tr><td>Satisfacción</td><td>Si la automatización se siente útil o molesta.</td></tr>
+              </tbody>
+            </table>
+
+            <h3>Privacidad y datos</h3>
+            <p>En Colombia, la Ley 1581 de 2012 regula el tratamiento de datos personales. Si vas a recolectar información, necesitas una finalidad clara, autorización cuando aplique, política de tratamiento y una forma de atender consultas o reclamos. No guardes más de lo necesario y no uses datos de salud, menores o pagos sin un diseño cuidadoso.</p>
+
+            <div class="callout callout-green">
+              <b>En la práctica</b>
+              <p>En el chatbot de Global Autos, la conversación está diseñada para responder con información aprobada, calificar al cliente y pasar a un asesor cuando la situación lo requiere. La IA ayuda a conversar; las reglas y la base de conocimiento evitan que prometa cosas que el negocio no puede cumplir.</p>
+            </div>
+          </div>
+          <div class="post-end"><span>Carlos Gutiérrez · PULSE</span><a href="#indice">Volver al índice ↑</a></div>
+        </article>
+
+        <!-- ============================================================
+             04 / RESTAURANTES
+             ============================================================ -->
+        <article class="post" id="restaurantes">
+          <div class="post-head"><span class="post-num">04</span><span class="post-cat">Software</span><span>5 min de lectura</span></div>
+          <h2>Software para restaurantes: menos fricción, más tiempo para atender</h2>
+          <p class="post-lede">En hora pico, cada paso extra se multiplica. Un sistema de pedidos sirve si reduce el ruido, no si le suma una pantalla más al mesero.</p>
+          <div class="post-body">
+            <p>En un restaurante, la tecnología compite con el ruido, el calor, la prisa y el cliente que ya tiene hambre. Si el sistema no es obvio en tres segundos, el equipo lo abandona. Por eso el diseño de la operación importa más que la cantidad de funciones.</p>
+
+            <h3>El problema no es la comanda, es la fricción</h3>
+            <p>Los errores suelen aparecer en los mismos lugares: el mesero anota mal, la cocina no ve el pedido, alguien grita “¿quién pidió esto?”, la cuenta se demora y el cliente se va con una mala impresión. La tecnología puede ayudar, pero solo si elimina pasos, no si los duplica.</p>
+
+            <h3>Qué debe resolver un sistema de mesa</h3>
+            <ul class="checklist">
+              <li>Menú digital claro y actualizado.</li>
+              <li>Pedido desde la mesa con NFC o QR.</li>
+              <li>Confirmación visible para el cliente.</li>
+              <li>Pedido que llega a cocina o barra en tiempo real.</li>
+              <li>Llamado al mesero sin gritar.</li>
+              <li>Roles y permisos por persona.</li>
+              <li>Forma de corregir o cancelar un pedido.</li>
+              <li>Resumen de ventas y productos más pedidos.</li>
+              <li>Reseña o feedback al finalizar.</li>
+            </ul>
+
+            <h3>La adopción es el verdadero lanzamiento</h3>
+            <p>Puedes tener el mejor software del mundo y fracasar si el equipo no lo entiende. La capacitación no es una reunión de una hora: es práctica, acompañamiento y una persona responsable durante la primera semana.</p>
+            <ul>
+              <li>Prueba el flujo con el equipo real, no solo con el dueño.</li>
+              <li>Define qué hacer si se cae internet o se descarga el celular.</li>
+              <li>Ten un plan B en papel para la hora pico.</li>
+              <li>Escucha al mesero: él ve los problemas que el dueño no ve.</li>
+              <li>Mide antes y después, no solo la opinión.</li>
+            </ul>
+
+            <h3>Qué medir</h3>
+            <table>
+              <thead>
+                <tr><th>Indicador</th><th>Por qué importa</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Tiempo entre pedido y preparación</td><td>Muestra si la cocina recibe a tiempo.</td></tr>
+                <tr><td>Errores de pedido</td><td>Revela problemas de comunicación o interfaz.</td></tr>
+                <tr><td>Tiempo para pedir la cuenta</td><td>Impacta la rotación de mesas.</td></tr>
+                <tr><td>Llamados al mesero</td><td>Indica si la atención está siendo reactiva.</td></tr>
+                <tr><td>Reseñas y quejas</td><td>Muestra la experiencia después del servicio.</td></tr>
+                <tr><td>Uso real por turno</td><td>Si el equipo adoptó la herramienta o la evita.</td></tr>
+              </tbody>
+            </table>
+
+            <h3>Construir o comprar</h3>
+            <p>Comprar una solución existente suele ser más rápido y económico. Construir a medida tiene sentido cuando el flujo es muy particular, cuando necesitas integraciones que no existen o cuando el software actual te obliga a trabajar peor. Antes de construir, pregúntate si el problema es de herramienta o de proceso.</p>
+
+            <div class="callout">
+              <b>Pulse Resto</b>
+              <p>Pulse Resto nace de esa lógica: menú digital, pedidos desde la mesa con NFC o QR, llamado al mesero, panel de pedidos en vivo y reseñas al finalizar. La meta no es llenar la pantalla de botones, sino que el cliente pida fácil y el equipo trabaje con menos interrupciones.</p>
+            </div>
+          </div>
+          <div class="post-end"><span>Carlos Gutiérrez · PULSE</span><a href="#indice">Volver al índice ↑</a></div>
+        </article>
+
+        <!-- ============================================================
+             05 / MANTENIMIENTO
+             ============================================================ -->
+        <article class="post" id="mantenimiento">
+          <div class="post-head"><span class="post-num">05</span><span class="post-cat">Soporte</span><span>6 min de lectura</span></div>
+          <h2>Mantenimiento de computadores: 7 señales de que tu equipo te está frenando</h2>
+          <p class="post-lede">Un computador lento no siempre necesita reemplazo. A veces necesita limpieza, un disco SSD, más memoria o simplemente dejar de abrir veinte pestañas. Lo importante es diagnosticar antes de gastar.</p>
+          <div class="post-body">
+            <p>El mantenimiento no es un lujo de empresas grandes. Es lo que evita que un equipo se apague en la mitad de una factura, una clase o una jornada de trabajo. Estas son las señales que más veo y lo que suelen significar.</p>
+
+            <h3>Siete señales de alerta</h3>
+            <ol>
+              <li><strong>Arranca muy lento:</strong> el sistema tarda minutos en estar listo. Puede ser disco mecánico, exceso de programas de inicio o falta de memoria.</li>
+              <li><strong>El ventilador suena fuerte:</strong> el equipo está trabajando de más para enfriarse. Polvo, pasta térmica seca o procesos pesados.</li>
+              <li><strong>Se calienta y se apaga:</strong> protección térmica. No lo ignores: puede dañar componentes.</li>
+              <li><strong>Se congela o reinicia solo:</strong> puede ser memoria, disco, controladores o fuente de poder.</li>
+              <li><strong>El disco está casi lleno:</strong> Windows necesita espacio para actualizaciones y archivos temporales.</li>
+              <li><strong>Aparecen ventanas o programas que no instalaste:</strong> posible adware o malware. Requiere revisión y limpieza.</li>
+              <li><strong>La batería dura muy poco:</strong> desgaste normal, pero conviene revisar consumo y salud de la batería.</li>
+            </ol>
+
+            <h3>Qué incluye un mantenimiento serio</h3>
+            <ul class="checklist">
+              <li>Diagnóstico de hardware y software.</li>
+              <li>Respaldo de la información importante antes de tocar nada.</li>
+              <li>Limpieza interna y externa con cuidado.</li>
+              <li>Revisión de temperaturas y ventilación.</li>
+              <li>Cambio de pasta térmica cuando hace falta.</li>
+              <li>Actualización a SSD o ampliación de memoria si el equipo lo permite.</li>
+              <li>Revisión de arranque, controladores y actualizaciones.</li>
+              <li>Limpieza de programas innecesarios y elementos de inicio.</li>
+              <li>Revisión de seguridad y licencias.</li>
+              <li>Prueba final con el usuario.</li>
+            </ul>
+            <p>Ojo: “formatear” no es un mantenimiento. Es una decisión extrema. Si se hace, debe incluir respaldo, instalación limpia, controladores, programas y una explicación clara de lo que se perdió y lo que se recuperó.</p>
+
+            <h3>Cada cuánto</h3>
+            <table>
+              <thead>
+                <tr><th>Entorno</th><th>Frecuencia sugerida</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Casa / oficina con poco polvo</td><td>Cada 12 meses.</td></tr>
+                <tr><td>Oficina con mucho uso</td><td>Cada 6 a 12 meses.</td></tr>
+                <tr><td>Taller, cocina o zona con polvo</td><td>Cada 3 a 6 meses.</td></tr>
+                <tr><td>Equipo con fallas recurrentes</td><td>Diagnóstico inmediato, no esperar.</td></tr>
+              </tbody>
+            </table>
+
+            <h3>Reparar o reemplazar</h3>
+            <p>Si el equipo tiene menos de cinco años, un SSD y más memoria pueden darle una segunda vida a un costo menor que uno nuevo. Si la placa, la pantalla o la fuente están fallando y el equipo ya es viejo, a veces la reparación no se justifica. La decisión debe salir de un diagnóstico, no de la intuición.</p>
+
+            <h3>Seguridad que no se ve</h3>
+            <p>El mantenimiento también es seguridad: actualizaciones, contraseñas fuertes, autenticación en dos pasos, antivirus actualizado y copias de seguridad. Una copia que nunca se ha probado no es una copia confiable. Si tu información solo existe en ese computador, no tienes respaldo: tienes una esperanza.</p>
+
+            <div class="callout callout-green">
+              <b>Una regla simple</b>
+              <p>Antes de cambiar piezas, mide. Antes de formatear, respalda. Antes de culpar al computador, revisa qué programas están corriendo. El diagnóstico honesto ahorra dinero y evita soluciones que no resuelven el problema real.</p>
+            </div>
+          </div>
+          <div class="post-end"><span>Carlos Gutiérrez · PULSE</span><a href="#indice">Volver al índice ↑</a></div>
+        </article>
+
+        <!-- ============================================================
+             06 / ESCRUTINIO
+             ============================================================ -->
+        <article class="post" id="escrutinio">
+          <div class="post-head"><span class="post-num">06</span><span class="post-cat">Operación</span><span>6 min de lectura</span></div>
+          <h2>Soporte técnico en un escrutinio: lo que aprendí trabajando bajo presión</h2>
+          <p class="post-lede">Hay trabajos donde “más o menos” no sirve. Un escrutinio es uno de ellos. La tecnología tiene que sostener el proceso, no convertirse en el problema.</p>
+          <div class="post-body">
+            <p>Hice parte del soporte técnico del escrutinio presidencial 2027 en Colombia. No puedo compartir detalles operativos, ubicaciones ni procedimientos internos, y eso hace parte de la seriedad del trabajo. Pero sí puedo contar lo que aprendí y cómo eso mejora la forma en que atiendo cualquier proyecto.</p>
+
+            <h3>Lo que no se ve en una jornada electoral</h3>
+            <p>La gente ve el día de la votación. Lo que sostiene esa jornada es lo que pasó antes: equipos revisados, conectividad probada, planes de contingencia, roles definidos, documentación y personas que saben a quién llamar. La improvisación es el enemigo silencioso.</p>
+
+            <h3>Cinco lecciones que aplico en todo</h3>
+            <ol>
+              <li><strong>Preparar antes de necesitar.</strong> No se prueba el plan B cuando el plan A falla. Se prueba antes, en frío, con calma.</li>
+              <li><strong>Redundancia con propósito.</strong> Tener un respaldo no es acumular equipos: es saber qué reemplaza a qué y en cuánto tiempo.</li>
+              <li><strong>Listas de verificación.</strong> Bajo presión, la memoria falla. Una lista bien hecha evita saltarse pasos críticos.</li>
+              <li><strong>Comunicación clara.</strong> Un incidente sin información se convierte en rumor. Hay que reportar qué pasó, qué se está haciendo y cuándo se espera una actualización.</li>
+              <li><strong>Documentar.</strong> Lo que no queda registrado no se puede auditar ni mejorar. El registro también protege a las personas.</li>
+            </ol>
+
+            <h3>Tecnología bajo presión</h3>
+            <p>En una operación crítica, la tecnología se evalúa por su confiabilidad, no por lo moderna que sea. Un equipo que funciona, una red estable, una fuente de energía confiable y un procedimiento claro valen más que una herramienta nueva que nadie probó.</p>
+            <ul>
+              <li>Verifica hardware, software y periféricos antes del inicio.</li>
+              <li>Prueba la conectividad y ten una alternativa si falla.</li>
+              <li>Define qué se puede hacer sin internet y qué no.</li>
+              <li>Protege la integridad de los datos: accesos, permisos y registro de cambios.</li>
+              <li>Ten un canal de escalamiento y úsalo a tiempo.</li>
+              <li>No improvises sobre datos sensibles. Si no sabes, pregunta.</li>
+            </ul>
+
+            <h3>Lo que esto significa para tu negocio</h3>
+            <p>No necesitas un escrutinio para aplicar estas ideas. Si tu negocio depende de un sistema para facturar, atender pedidos o cobrar, ese sistema es crítico. Pregúntate qué pasa si se cae internet, si falla el computador, si alguien borra un archivo o si el proveedor no responde.</p>
+            <p>La confiabilidad no es suerte. Es la suma de decisiones aburridas: respaldos, pruebas, documentación, roles y mantenimiento. La parte emocionante viene después: el negocio sigue funcionando.</p>
+
+            <div class="callout">
+              <b>Lo más valioso que aprendí</b>
+              <p>Bajo presión, la calma no es un rasgo de personalidad: es el resultado de haber preparado lo que se podía preparar. Cuando el proceso está claro, el equipo puede concentrarse en resolver, no en adivinar.</p>
+            </div>
+
+            <h3>Checklist para tu operación</h3>
+            <ul class="checklist">
+              <li>¿Qué pasa si se cae internet?</li>
+              <li>¿Quién responde si falla el sistema?</li>
+              <li>¿Cuándo se probó el último respaldo?</li>
+              <li>¿Los accesos están a nombre del negocio?</li>
+              <li>¿Hay un plan B documentado y alguien que lo conozca?</li>
+              <li>¿El equipo sabe a quién escalar y en cuánto tiempo?</li>
+              <li>¿Se registran los incidentes y las soluciones?</li>
+              <li>¿La información crítica existe en más de un lugar?</li>
+            </ul>
+            <p>Si alguna respuesta es “no sé” o “nunca lo hemos probado”, ahí está el siguiente paso. No necesitas montar una sala de crisis: necesitas saber qué harías antes de que pase.</p>
+          </div>
+          <div class="post-end"><span>Carlos Gutiérrez · PULSE</span><a href="#indice">Volver al índice ↑</a></div>
+        </article>
+
+        <!-- ============================================================
+             07 / PROVEEDOR
+             ============================================================ -->
+        <article class="post" id="proveedor">
+          <div class="post-head"><span class="post-num">07</span><span class="post-cat">Negocios</span><span>5 min de lectura</span></div>
+          <h2>Cómo elegir un proveedor tecnológico sin arrepentirte</h2>
+          <p class="post-lede">El precio más bajo no siempre es el más barato. Un proyecto mal entregado cuesta tiempo, clientes y reputación. Estas preguntas te ayudan a elegir mejor.</p>
+          <div class="post-body">
+            <p>Contratar tecnología es una relación, no solo una compra. Vas a compartir información, accesos y expectativas. Elegir bien desde el principio evita meses de frustración.</p>
+
+            <h3>Preguntas antes de firmar</h3>
+            <ul>
+              <li>¿Qué incluye exactamente el proyecto y qué no?</li>
+              <li>¿Cuáles son los entregables y las fechas?</li>
+              <li>¿Quién es el dueño del dominio, el hosting y el código?</li>
+              <li>¿Cómo se manejan los cambios y los imprevistos?</li>
+              <li>¿Qué pasa si algo falla después de la entrega?</li>
+              <li>¿Hay soporte? ¿Por cuánto tiempo y a qué costo?</li>
+              <li>¿Cómo se protegen los datos y los accesos?</li>
+              <li>¿Me van a capacitar para administrar el sitio o el sistema?</li>
+              <li>¿Puedo ver ejemplos reales y hablar con clientes anteriores?</li>
+              <li>¿Qué pasa si decido terminar la relación?</li>
+            </ul>
+            <p>Si la respuesta es “eso se ve sobre la marcha”, no es una respuesta. Es una señal.</p>
+
+            <h3>Señales de alerta</h3>
+            <ul>
+              <li>No hay contrato ni alcance escrito.</li>
+              <li>Prometen todo en tiempo récord y sin pedir información.</li>
+              <li>No te dan acceso a tus propias cuentas.</li>
+              <li>El precio cambia sin explicación.</li>
+              <li>No hay documentación ni capacitación.</li>
+              <li>Evitan hablar de seguridad, respaldos o soporte.</li>
+              <li>Usan presión: “es hoy o se pierde el precio”.</li>
+              <li>No pueden mostrar proyectos reales.</li>
+            </ul>
+
+            <h3>El costo total no es el precio</h3>
+            <table>
+              <thead>
+                <tr><th>Concepto</th><th>Qué preguntar</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Dominio y hosting</td><td>¿Quién paga y a nombre de quién quedan?</td></tr>
+                <tr><td>Mantenimiento</td><td>¿Cuánto cuesta al año y qué incluye?</td></tr>
+                <tr><td>Cambios</td><td>¿Cómo se cobran las actualizaciones menores?</td></tr>
+                <tr><td>Soporte</td><td>¿Cuál es el tiempo de respuesta y el horario?</td></tr>
+                <tr><td>Licencias</td><td>¿Las herramientas tienen costo recurrente?</td></tr>
+                <tr><td>Migración</td><td>¿Qué pasa si quieres cambiar de proveedor?</td></tr>
+              </tbody>
+            </table>
+
+            <h3>Entrega y traspaso</h3>
+            <ul class="checklist">
+              <li>Accesos entregados y a tu nombre.</li>
+              <li>Documentación básica de cómo funciona todo.</li>
+              <li>Capacitación para tu equipo.</li>
+              <li>Respaldo inicial y política de copias.</li>
+              <li>Lista de cuentas, licencias y vencimientos.</li>
+              <li>Contacto de soporte y tiempos de respuesta.</li>
+              <li>Plan de salida: cómo te llevas tus datos.</li>
+            </ul>
+
+            <h3>Cómo trabajo yo</h3>
+            <p>Prefiero empezar con un diagnóstico corto y un alcance escrito. Así sabes qué vas a recibir, cuánto cuesta y cuánto tarda. Durante el proyecto muestro avances y pruebo en condiciones reales. Al final entrego accesos, documentación y acompañamiento. Si algo no puedo hacer, lo digo antes de empezar.</p>
+
+            <div class="callout callout-green">
+              <b>Una buena señal</b>
+              <p>Un proveedor serio te hace preguntas incómodas antes de cobrar: qué necesitas, qué has intentado, qué pasa si falla, quién administra las cuentas. Las preguntas incómodas al inicio evitan problemas caros al final.</p>
+            </div>
+          </div>
+          <div class="post-end"><span>Carlos Gutiérrez · PULSE</span><a href="#indice">Volver al índice ↑</a></div>
+        </article>
+
+        <!-- ============================================================
+             08 / GOOGLE
+             ============================================================ -->
+        <article class="post" id="google">
+          <div class="post-head"><span class="post-num">08</span><span class="post-cat">Presencia local</span><span>5 min de lectura</span></div>
+          <h2>Google Maps y Google Business: el escaparate que casi nadie cuida</h2>
+          <p class="post-lede">Muchas personas buscan “cerca de mí” antes de mirar una página web. Si tu ficha está incompleta, pierdes clientes que ya estaban listos para comprar.</p>
+          <div class="post-body">
+            <p>Para un negocio local, la ficha de Google es una de las primeras impresiones más importantes. Aparece en Maps, en el buscador y en el teléfono de alguien que está a pocas cuadras. Una ficha completa transmite confianza; una abandonada transmite duda.</p>
+
+            <h3>Tu ficha es tu vitrina</h3>
+            <p>Antes de entrar a tu sitio, la persona ve tu nombre, categoría, calificación, fotos, horario y dirección. Esa información decide si sigue mirando o busca otra opción. No necesitas trucos: necesitas estar completo y actualizado.</p>
+
+            <h3>Completa lo que Google pide</h3>
+            <ul class="checklist">
+              <li>Nombre real del negocio, sin palabras clave de más.</li>
+              <li>Categoría principal y categorías secundarias correctas.</li>
+              <li>Dirección exacta o zona de servicio.</li>
+              <li>Teléfono y WhatsApp actualizados.</li>
+              <li>Horarios normales, fines de semana y festivos.</li>
+              <li>Sitio web y enlace de reseñas.</li>
+              <li>Fotos reales: fachada, interior, equipo, productos.</li>
+              <li>Servicios y productos con descripciones claras.</li>
+              <li>Atributos: accesibilidad, formas de pago, estacionamiento.</li>
+              <li>Preguntas frecuentes respondidas.</li>
+            </ul>
+
+            <h3>Reseñas: pedirlas bien</h3>
+            <p>Las reseñas no se compran. Se ganan con un buen servicio y se facilitan con el pedido correcto. El momento ideal es justo después de una experiencia positiva. Un QR en la mesa, una tarjeta NFC en el mostrador o un mensaje de seguimiento pueden ayudar, siempre que no se vuelvan invasivos.</p>
+            <ul>
+              <li>Pide la reseña en persona, con una frase simple.</li>
+              <li>Facilita el enlace directo, sin pasos intermedios.</li>
+              <li>Responde todas las reseñas, también las negativas.</li>
+              <li>Nunca ofrezcas regalos a cambio de reseñas falsas.</li>
+              <li>No discutas en público: ofrece resolver por privado.</li>
+            </ul>
+
+            <h3>Publicaciones, preguntas y mensajes</h3>
+            <p>Google Business permite publicar novedades, ofertas y eventos. No necesitas publicar todos los días; necesitas que la información importante esté visible. Revisa las preguntas frecuentes: otras personas ven las respuestas y eso reduce llamadas repetidas. Si activas mensajes, responde rápido o desactívalos.</p>
+
+            <h3>Errores que cuestan clientes</h3>
+            <ul>
+              <li>Dirección o teléfono desactualizados.</li>
+              <li>Horarios que no coinciden con la realidad.</li>
+              <li>Fotos viejas, borrosas o de stock.</li>
+              <li>Reseñas sin responder durante meses.</li>
+              <li>Nombre del negocio lleno de palabras clave.</li>
+              <li>Enlaces que llevan a una página caída.</li>
+              <li>Ignorar los datos: llamadas, rutas, clics y búsquedas.</li>
+            </ul>
+
+            <div class="callout">
+              <b>Consistencia</b>
+              <p>Tu nombre, dirección y teléfono deben ser los mismos en Google, en tu web, en redes y en directorios. Esa consistencia ayuda a que las personas y los buscadores confíen en la información. Si cambias un dato, cámbialo en todos lados.</p>
+            </div>
+          </div>
+          <div class="post-end"><span>Carlos Gutiérrez · PULSE</span><a href="#indice">Volver al índice ↑</a></div>
+        </article>
+
+        <!-- ============================================================
+             09 / AUTOMATIZACIÓN
+             ============================================================ -->
+        <article class="post" id="automatizacion">
+          <div class="post-head"><span class="post-num">09</span><span class="post-cat">Automatización</span><span>6 min de lectura</span></div>
+          <h2>Automatización con n8n: apaga el piloto automático de las tareas repetitivas</h2>
+          <p class="post-lede">Automatizar no es reemplazar personas. Es quitarles el trabajo repetitivo para que puedan dedicarse a lo que sí requiere criterio.</p>
+          <div class="post-body">
+            <p>n8n es una herramienta de automatización que conecta aplicaciones y ejecuta flujos sin que tengas que escribir todo desde cero. Sirve para mover datos, enviar mensajes, crear registros, generar reportes y coordinar tareas entre sistemas.</p>
+
+            <h3>Qué vale la pena automatizar</h3>
+            <ul>
+              <li>Registrar leads de un formulario o de WhatsApp en una hoja de cálculo.</li>
+              <li>Enviar recordatorios de citas o pagos.</li>
+              <li>Crear tareas cuando llega una solicitud.</li>
+              <li>Generar reportes periódicos con datos de varias fuentes.</li>
+              <li>Responder preguntas frecuentes con una base aprobada.</li>
+              <li>Avisar a una persona cuando algo requiere atención.</li>
+            </ul>
+
+            <h3>Qué no deberías automatizar sin cuidado</h3>
+            <ul>
+              <li>Decisiones que requieren criterio humano.</li>
+              <li>Casos sensibles: salud, menores, quejas o excepciones.</li>
+              <li>Pagos sin verificación del proveedor.</li>
+              <li>Mensajes masivos sin consentimiento.</li>
+              <li>Procesos que todavía no están definidos.</li>
+            </ul>
+            <blockquote>Si el proceso es un desastre manual, automatizarlo solo hace que el desastre sea más rápido.</blockquote>
+
+            <h3>El patrón: disparador, validación, acción, registro</h3>
+            <ol>
+              <li><strong>Disparador:</strong> qué inicia el flujo (un mensaje, un formulario, una hora).</li>
+              <li><strong>Validación:</strong> qué datos deben existir y qué casos se rechazan.</li>
+              <li><strong>Acción:</strong> qué se hace (crear cita, enviar correo, actualizar estado).</li>
+              <li><strong>Registro:</strong> qué se guarda para auditar y mejorar.</li>
+              <li><strong>Notificación:</strong> a quién se avisa si algo falla.</li>
+            </ol>
+
+            <h3>Seguridad</h3>
+            <ul>
+              <li>Guarda credenciales en el gestor de secretos, no en el flujo.</li>
+              <li>Da permisos mínimos a cada integración.</li>
+              <li>Valida los datos antes de escribir en otro sistema.</li>
+              <li>Diseña reintentos para fallos temporales.</li>
+              <li>Evita duplicados con identificadores únicos.</li>
+              <li>Registra errores y ten un canal de alerta.</li>
+              <li>Revisa qué datos personales estás tratando y por qué.</li>
+            </ul>
+
+            <h3>Empieza por un proceso</h3>
+            <p>No automatices toda la empresa de una vez. Elige un proceso repetitivo, con reglas claras y bajo riesgo. Mídelo durante dos semanas. Si funciona, amplía. Si no, corrígelo antes de sumar más piezas. La automatización útil es aburrida: pasa desapercibida porque hace su trabajo.</p>
+
+            <div class="callout callout-green">
+              <b>En la práctica</b>
+              <p>En el proyecto de Odontics diseñamos un flujo de atención administrativa con n8n: preguntas frecuentes, coordinación de citas y escalamiento a una persona. La regla fue clara desde el inicio: nada de diagnósticos, datos clínicos ni promesas de disponibilidad que el calendario no pueda confirmar.</p>
+            </div>
+          </div>
+          <div class="post-end"><span>Carlos Gutiérrez · PULSE</span><a href="#indice">Volver al índice ↑</a></div>
+        </article>
+
+        <!-- CTA -->
+        <div class="blog-cta screen-only">
+          <p class="eyebrow eyebrow-light">¿Siguiente paso?</p>
+          <h2>Si algo de esto te suena familiar, hablemos.</h2>
+          <p>Cuéntame qué necesita tu negocio. Te respondo personalmente y te digo con claridad si puedo ayudarte, cuánto cuesta y cuánto tarda. También puedes descargar el blog completo en PDF.</p>
+          <div class="actions">
+            <a class="button button-green" href="../index.html#contacto">Ir a contacto <span aria-hidden="true">↗</span></a>
+            <a class="button button-outline-light" href="carlos-gutierrez-blog.pdf" download>Descargar PDF <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============================================================
+         CIERRE DEL PDF (solo impresión)
+         ============================================================ -->
+    <section class="print-only print-final">
+      <p class="eyebrow">Contacto</p>
+      <h2>¿Construimos algo que funcione?</h2>
+      <p>Cuéntame qué necesita tu negocio. Te respondo personalmente y te digo con claridad si puedo ayudarte, cuánto cuesta y cuánto tarda.</p>
+      <p class="print-final-contact">
+        <strong>carmgc01@gmail.com</strong><br>
+        +57 324 644 9204<br>
+        Medellín, Colombia<br>
+        pulse-catalogo.pages.dev
+      </p>
+      <p class="print-final-note">Carlos Mario Gutiérrez Castro · Fundador de PULSE · 2026</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="../index.html" aria-label="Carlos Gutiérrez, ir al inicio">
+            <span class="brand-mark" aria-hidden="true">CG</span>
+            <span><span class="brand-name">Carlos Gutiérrez<span>.</span></span><span class="brand-sub">Tecnología aplicada</span></span>
+          </a>
+          <p>Páginas web, NFC, QR, IA, software y soporte técnico para negocios reales. Fundador de PULSE.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Navegación del pie">
+          <a href="../index.html#perfil">Perfil</a>
+          <a href="../index.html#servicios">Servicios</a>
+          <a href="../index.html#proyectos">Proyectos</a>
+          <a href="index.html">Blog</a>
+          <a href="carlos-gutierrez-blog.pdf" download>Blog en PDF</a>
+          <a href="https://pulse-catalogo.pages.dev/" target="_blank" rel="noopener noreferrer">PULSE ↗</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Carlos Mario Gutiérrez Castro. Medellín, Colombia.</span>
+        <span>Hecho con HTML, CSS y JavaScript · Sin dependencias</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

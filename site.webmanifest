@@ -1,0 +1,17 @@
+{
+  "name": "Carlos Gutiérrez · Tecnología aplicada",
+  "short_name": "Carlos G.",
+  "description": "Páginas web, tarjetas NFC, códigos QR, chatbots con IA, software y soporte técnico para negocios.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6f7f2",
+  "theme_color": "#141714",
+  "lang": "es-CO",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

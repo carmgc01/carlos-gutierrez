@@ -1,0 +1,90 @@
+# Carlos Gutiérrez · Tecnología aplicada
+
+Sitio personal y blog de **Carlos Mario Gutiérrez Castro**, fundador de PULSE. Reúne el portafolio, los servicios, la experiencia y nueve artículos técnicos sobre web, NFC, códigos QR, IA, software, mantenimiento y operaciones críticas.
+
+El sitio es estático: HTML, CSS y JavaScript sin frameworks ni dependencias. Incluye una versión PDF del blog lista para descargar y compartir.
+
+## Contenido
+
+| Archivo | Qué contiene |
+| --- | --- |
+| `index.html` | Página de presentación: perfil, servicios, proyectos, proceso, blog y contacto. |
+| `blog/index.html` | Blog completo con nueve artículos, índice y portada de impresión. |
+| `blog/carlos-gutierrez-blog.pdf` | Blog en PDF con portada, perfil, proyectos, artículos y contacto. |
+| `404.html` | Página de error con la misma identidad visual. |
+| `assets/css/site.css` | Identidad visual, diseño responsive, animaciones y estilos de impresión. |
+| `assets/js/boot.js` | Activa las animaciones antes de pintar la página. |
+| `assets/js/site.js` | Menú móvil, aparición al scroll, progreso de lectura e índice activo. |
+| `assets/img/` | Capturas y recursos de los proyectos. |
+| `assets/fonts/` | DM Sans, Space Grotesk y DM Mono servidas localmente. |
+| `tools/build-pdf.mjs` | Regenera el PDF con Chromium y el protocolo DevTools. |
+| `.github/workflows/pages.yml` | Publicación automática en GitHub Pages. |
+
+## Vista previa local
+
+```bash
+cd carlos-gutierrez
+python3 -m http.server 8099
+```
+
+Abre `http://localhost:8099/`. El blog está en `http://localhost:8099/blog/`.
+
+## Regenerar el PDF
+
+Requiere Node.js 18+ y Chromium (o Google Chrome) instalado.
+
+```bash
+node tools/build-pdf.mjs
+```
+
+El script abre el blog en modo headless, espera las fuentes, imprime con fondos y guarda el resultado en `blog/carlos-gutierrez-blog.pdf`. Si Chromium está en otra ruta:
+
+```bash
+CHROME=/usr/bin/google-chrome node tools/build-pdf.mjs
+```
+
+## Publicar en GitHub Pages
+
+El repositorio incluye un flujo de trabajo que publica el sitio en cada push a `main`.
+
+1. Crea el repositorio y sube el contenido:
+
+```bash
+git init
+git add .
+git commit -m "Sitio personal y blog de Carlos Gutiérrez"
+git branch -M main
+git remote add origin https://github.com/TU-USUARIO/TU-REPO.git
+git push -u origin main
+```
+
+2. En GitHub, entra a **Settings → Pages** y selecciona **GitHub Actions** como fuente. El flujo `pages.yml` también puede habilitarlo automáticamente.
+3. Espera la acción **Deploy to GitHub Pages**. La URL queda en la pestaña **Actions** y en **Settings → Pages**.
+
+La URL será `https://TU-USUARIO.github.io/TU-REPO/` (o `https://TU-USUARIO.github.io/` si el repositorio se llama `TU-USUARIO.github.io`). Después de publicar, actualiza las etiquetas `og:image` y los datos estructurados con la URL final si quieres compartir el enlace con vista previa.
+
+## Personalizar
+
+- **Contacto:** busca `carmgc01@gmail.com` y `573246449204` en `index.html`, `blog/index.html` y el perfil del PDF.
+- **Proyectos:** edita las tarjetas de la sección `#proyectos` en `index.html` y las capturas en `assets/img/`.
+- **Blog:** los artículos están en `blog/index.html`, uno por `<article class="post" id="...">`. El índice del blog y el índice del PDF deben actualizarse si agregas o quitas artículos.
+- **PDF:** después de cambiar el contenido, ejecuta `node tools/build-pdf.mjs`.
+- **Colores y tipografía:** todo está en `:root` dentro de `assets/css/site.css`.
+
+## Notas técnicas
+
+- Sin frameworks, sin build y sin dependencias de JavaScript.
+- Fuentes locales para que el sitio y el PDF no dependan de Google Fonts.
+- CSP en el HTML, enlaces externos con `rel="noopener noreferrer"` y formularios inexistentes (no se reciben datos).
+- `prefers-reduced-motion` respetado.
+- Diseño probado de 320 px a 1920 px.
+- PDF generado con fondos, saltos de página y enlaces visibles en impresión.
+
+## Licencia
+
+Código bajo licencia MIT. Los textos, artículos y capturas se publican para presentación profesional; si quieres reutilizarlos, escribe a `carmgc01@gmail.com`.
+
+---
+
+**Carlos Mario Gutiérrez Castro** · Fundador de PULSE · Medellín, Colombia  
+[carmgc01@gmail.com](mailto:carmgc01@gmail.com) · [+57 324 644 9204](https://wa.me/573246449204) · [PULSE](https://pulse-catalogo.pages.dev/)
